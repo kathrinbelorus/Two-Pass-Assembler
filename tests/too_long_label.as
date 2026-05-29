@@ -1,0 +1,1 @@
+ThisIsALabelNameThatIsTooLongAndShouldBeAnError12345678987654321: mov r1, r7

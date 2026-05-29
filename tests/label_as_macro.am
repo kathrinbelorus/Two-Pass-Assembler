@@ -1,0 +1,2 @@
+loop:	mov r4, r5
+	prn #-6
